@@ -19,14 +19,14 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .top nav a[aria-current]{box-shadow:inset 0 -2px var(--gold)}
 
 /* hero and landscape */
-.hero{padding:clamp(20px,4vw,48px) max(5vw,16px) 0;background:var(--sky)}
-.hero h1{font-size:clamp(36px,6vw,58px);letter-spacing:-.01em}
-.hero p{margin:10px 0 0;font-size:19px;color:var(--muted);max-width:44ch}
-.page-title{padding:clamp(20px,3vw,36px) max(5vw,16px) 0;background:var(--sky)}
-.page-title h1{font-size:clamp(32px,5vw,46px)}
+.hero{padding:clamp(16px,2.5vw,32px) max(5vw,16px) 0;background:var(--sky)}
+.hero h1{font-size:clamp(32px,4.5vw,46px);letter-spacing:-.01em}
+.hero p{margin:8px 0 0;font-size:18px;color:var(--muted);max-width:44ch}
+.page-title{padding:clamp(14px,2vw,24px) max(5vw,16px) 0;background:var(--sky)}
+.page-title h1{font-size:clamp(28px,4vw,38px)}
 .field{background:var(--sky)}
-.field img{display:block;width:100%;height:clamp(150px,22vw,260px);object-fit:cover;object-position:center bottom}
-.field.short img{height:clamp(90px,12vw,140px)}
+.field img{display:block;width:100%;height:clamp(90px,14vw,190px);object-fit:cover;object-position:center 40%}
+.field.short img{height:clamp(64px,8vw,110px)}
 
 /* body layout */
 .wrap{max-width:1120px;margin:0 auto;padding:clamp(28px,4vw,56px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:clamp(28px,5vw,64px)}
