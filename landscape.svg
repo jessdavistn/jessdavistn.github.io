@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef3ec"/>
+      <stop offset="1" stop-color="#f7efd9"/>
+    </linearGradient>
+    <symbol id="pine" viewBox="-14 0 28 46" overflow="visible">
+      <path d="M0 0 L-9 20 L-4 20 L-13 38 L13 38 L4 20 L9 20Z"/>
+      <rect x="-2" y="38" width="4" height="8"/>
+    </symbol>
+    <symbol id="oak" viewBox="-20 0 40 46" overflow="visible">
+      <ellipse cx="0" cy="18" rx="18" ry="16"/>
+      <ellipse cx="-10" cy="24" rx="10" ry="9"/>
+      <ellipse cx="11" cy="24" rx="10" ry="9"/>
+      <rect x="-2.5" y="30" width="5" height="16"/>
+    </symbol>
+  </defs>
+  <rect width="1200" height="300" fill="url(#sky)"/>
+  <circle cx="905" cy="118" r="34" fill="#e8c46a" opacity=".55"/>
+  <path d="M0 165 C150 120 300 150 450 136 C600 122 750 160 900 132 C1020 112 1120 142 1200 128 L1200 300 L0 300Z" fill="#a9c4a6"/>
+  <g fill="#7fa37f">
+    <use href="#oak" x="150" y="118" width="40" height="46"/>
+    <use href="#oak" x="560" y="112" width="34" height="40"/>
+    <use href="#oak" x="1010" y="104" width="36" height="42"/>
+  </g>
+  <path d="M0 212 C200 162 350 200 520 182 C700 164 850 212 1000 186 C1100 170 1160 190 1200 182 L1200 300 L0 300Z" fill="#3f6e47"/>
+  <g fill="#24452b">
+    <use href="#pine" x="38" y="160" width="28" height="46"/>
+    <use href="#pine" x="62" y="168" width="22" height="36"/>
+    <use href="#oak" x="270" y="150" width="40" height="46"/>
+    <use href="#pine" x="318" y="152" width="26" height="42"/>
+    <use href="#pine" x="800" y="160" width="28" height="46"/>
+    <use href="#oak" x="840" y="158" width="38" height="44"/>
+    <use href="#pine" x="1056" y="146" width="28" height="46"/>
+    <use href="#pine" x="1084" y="152" width="22" height="36"/>
+    <use href="#oak" x="1120" y="140" width="40" height="46"/>
+  </g>
+  <path d="M520 300 C600 270 560 250 640 232 C700 218 690 205 740 190 L752 191 C708 208 722 222 664 238 C594 256 646 278 606 300Z" fill="#cfe1df"/>
+  <path d="M0 262 C220 226 420 256 640 242 C860 228 1020 264 1200 246 L1200 300 L0 300Z" fill="#2f5d3a"/>
+</svg>
