@@ -81,3 +81,7 @@ footer{border-top:1px solid var(--rule);max-width:1180px;margin:0 auto;padding:2
   .entry .when{padding:0}
   .content h2{margin-top:36px}
 }
+
+.cv-embed{display:block;width:100%;height:max(85vh,900px);border:1px solid var(--rule);border-radius:6px;margin-top:8px;background:#fff}
+.content:has(.cv-embed){max-width:none}
+@media (max-width:700px){.cv-embed{height:80vh}}
